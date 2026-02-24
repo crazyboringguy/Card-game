@@ -1,1 +1,1 @@
-# this is a comparison between expected and observed probabilities of random hands in a game of teen patti in bulk simulation
+# This is a comparison between expected and observed probabilities of random hands in a game of Teen Patti in bulk simulation
